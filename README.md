@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Leonardo Prado Suzin. AI Intern." />
+<img src="assets/header.svg" width="100%" alt="Leonardo Prado Suzin. Software Engineer I." />
 
 <br/><br/>
 
@@ -16,13 +16,13 @@
 
 ## Sobre
 
-Estagiário de Inteligência Artificial na Dati e aluno de Sistemas de Informação na FURB. Trabalho com IA generativa na AWS, principalmente com Python e Amazon Bedrock.
+Engenheiro de Software I na Dati e aluno de Sistemas de Informação na FURB. Trabalho com IA generativa na AWS, principalmente com Python e Amazon Bedrock.
 
 Aqui ficam meus projetos pessoais, estudos e o TCC. O código de trabalho fica em outra conta.
 
-- **Hoje:** estágio em IA generativa na Dati
+- **Hoje:** Engenheiro de Software I na Dati, com IA generativa
 - **Formação:** Sistemas de Informação, FURB
-- **Certificação:** AWS Certified AI Business Strategist (AIB-C01)
+- **Certificações:** AWS Certified AI Business Strategist (AIB-C01) · AWS Certified AI Practitioner (AIF-C01)
 - **Base:** Blumenau, Santa Catarina, Brasil
 - **Ambiente:** Arch Linux
 
